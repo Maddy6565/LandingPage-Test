@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manideep Pabbathi — Cybersecurity & Cloud Security</title>
+    <meta name="description"
+        content="Manideep Pabbathi — Forward-thinking Cybersecurity & Cloud Security professional defending digital infrastructure with precision and purpose.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+
+<body>
+    <!-- Animated Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Gradient overlay -->
+    <div class="gradient-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">&lt;MP /&gt;</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#philosophy" class="nav-link">Philosophy</a>
+                <a href="#capabilities" class="nav-link">Capabilities</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#journey" class="nav-link">Journey</a>
+                <a href="assets/docs/resume.pdf" class="nav-link nav-resume" target="_blank">Resume</a>
+                <a href="#connect" class="nav-link nav-cta">Let's Connect</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <div class="mobile-overlay-content">
+            <a href="#philosophy" class="mobile-nav-link">Philosophy</a>
+            <a href="#capabilities" class="mobile-nav-link">Capabilities</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#journey" class="mobile-nav-link">Journey</a>
+            <a href="assets/docs/resume.pdf" class="mobile-nav-link" target="_blank">Resume</a>
+            <a href="#connect" class="mobile-nav-link mobile-nav-cta">Let's Connect</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-inner">
+            <div class="hero-badge reveal">
+                <span class="badge-dot"></span>
+                Actively Seeking Opportunities
+            </div>
+            <h1 class="hero-headline reveal">
+                <span class="hero-line">Defending the Cloud.</span>
+                <span class="hero-line hero-line-accent">Engineering Trust.</span>
+            </h1>
+            <div class="hero-typed reveal">
+                <span class="typed-prefix">I specialize in</span>
+                <span class="typed-text" id="typed-text"></span>
+                <span class="typed-cursor">|</span>
+            </div>
+            <p class="hero-sub reveal">
+                Building secure cloud architectures and proactive defense systems that protect what matters most: data,
+                people, and digital trust.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Explore Work</span>
+                    <i data-lucide="arrow-down-right"></i>
+                </a>
+                <a href="#capabilities" class="btn btn-ghost">
+                    <span>View Skills</span>
+                    <i data-lucide="layers"></i>
+                </a>
+                <a href="assets/docs/resume.pdf" target="_blank" class="btn btn-ghost">
+                    <span>Resume</span>
+                    <i data-lucide="file-text"></i>
+                </a>
+                <a href="#connect" class="btn btn-ghost">
+                    <span>Connect</span>
+                    <i data-lucide="send"></i>
+                </a>
+            </div>
+            <div class="hero-scroll-indicator reveal">
+                <div class="scroll-line"></div>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Philosophy / About Section -->
+    <section id="philosophy" class="section">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Philosophy</span>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-statement reveal">
+                    <h2 class="display-heading">
+                        I don't chase threats.<br>
+                        <span class="text-accent">I architect resilience.</span>
+                    </h2>
+                </div>
+                <div class="philosophy-body reveal">
+                    <p>
+                        Security isn't a checklist. It's a mindset. I approach every system with the curiosity of an
+                        attacker and the discipline of a builder. My work starts with understanding how systems break,
+                        and ends with making
+                        them unbreakable.
+                    </p>
+                    <p>
+                        From tightening IAM policies in complex AWS environments to automating threat detection
+                        pipelines, I focus on one thing: making infrastructure quietly, relentlessly secure. Not because
+                        it's trending, but because it's necessary.
+                    </p>
+                    <div class="philosophy-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="30">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Routing escalations reduced</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="40">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Investigation time saved</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">IAM compliance achieved</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Marquee -->
+    <div class="tech-marquee-container">
+        <div class="tech-marquee">
+            <div class="tech-track">
+                <!-- Set 1 -->
+                <i class="devicon-amazonwebservices-plain-wordmark"></i>
+                <i class="devicon-python-plain"></i>
+                <i class="devicon-terraform-plain"></i>
+                <i class="devicon-bash-plain"></i>
+                <i class="devicon-linux-plain"></i>
+                <i class="devicon-docker-plain"></i>
+                <i class="devicon-kubernetes-plain"></i>
+                <i class="devicon-git-plain"></i>
+                <i class="devicon-jenkins-line"></i>
+                <i class="devicon-grafana-plain"></i>
+                <i class="devicon-postgresql-plain"></i>
+                <i class="devicon-wireshark-plain"></i>
+                <!-- Set 2 (Duplicate for seamless loop) -->
+                <i class="devicon-amazonwebservices-plain-wordmark"></i>
+                <i class="devicon-python-plain"></i>
+                <i class="devicon-terraform-plain"></i>
+                <i class="devicon-bash-plain"></i>
+                <i class="devicon-linux-plain"></i>
+                <i class="devicon-docker-plain"></i>
+                <i class="devicon-kubernetes-plain"></i>
+                <i class="devicon-git-plain"></i>
+                <i class="devicon-jenkins-line"></i>
+                <i class="devicon-grafana-plain"></i>
+                <i class="devicon-postgresql-plain"></i>
+                <i class="devicon-wireshark-plain"></i>
+                <!-- Set 3 (Extra buffer) -->
+                <i class="devicon-amazonwebservices-plain-wordmark"></i>
+                <i class="devicon-python-plain"></i>
+                <i class="devicon-terraform-plain"></i>
+                <i class="devicon-bash-plain"></i>
+                <i class="devicon-linux-plain"></i>
+                <i class="devicon-docker-plain"></i>
+                <i class="devicon-kubernetes-plain"></i>
+                <i class="devicon-git-plain"></i>
+                <i class="devicon-jenkins-line"></i>
+                <i class="devicon-grafana-plain"></i>
+                <i class="devicon-postgresql-plain"></i>
+                <i class="devicon-wireshark-plain"></i>
+                <!-- Set 4 (Extra buffer) -->
+                <i class="devicon-amazonwebservices-plain-wordmark"></i>
+                <i class="devicon-python-plain"></i>
+                <i class="devicon-terraform-plain"></i>
+                <i class="devicon-bash-plain"></i>
+                <i class="devicon-linux-plain"></i>
+                <i class="devicon-docker-plain"></i>
+                <i class="devicon-kubernetes-plain"></i>
+                <i class="devicon-git-plain"></i>
+                <i class="devicon-jenkins-line"></i>
+                <i class="devicon-grafana-plain"></i>
+                <i class="devicon-postgresql-plain"></i>
+                <i class="devicon-wireshark-plain"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Capabilities Section -->
+    <section id="capabilities" class="section">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Capabilities</span>
+            </div>
+            <h2 class="section-heading reveal">What I Bring to the Table</h2>
+
+            <div class="capabilities-grid">
+                <!-- Cloud Security -->
+                <div class="capability-card reveal clickable-card" data-glow="cyan" data-modal="cap-cloud">
+                    <div class="card-icon">
+                        <i data-lucide="cloud"></i>
+                    </div>
+                    <h3>Cloud Security</h3>
+                    <p>Architecting and hardening cloud environments with defense-in-depth strategies across AWS.</p>
+                    <div class="card-tags">
+                        <span>AWS VPC & Networking</span>
+                        <span>IAM & Policies</span>
+                        <span>GuardDuty</span>
+                        <span>CloudTrail</span>
+                        <span>WAF & Shield</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
+
+                <!-- Security Operations -->
+                <div class="capability-card reveal clickable-card" data-glow="violet" data-modal="cap-secops">
+                    <div class="card-icon">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Security Operations</h3>
+                    <p>Monitoring, detecting, and responding to threats with precision and speed in SOC environments.
+                    </p>
+                    <div class="card-tags">
+                        <span>SIEM Operations</span>
+                        <span>Incident Response</span>
+                        <span>Threat Detection</span>
+                        <span>Log Analysis</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
+
+                <!-- Infrastructure & Networking -->
+                <div class="capability-card reveal clickable-card" data-glow="cyan" data-modal="cap-infra">
+                    <div class="card-icon">
+                        <i data-lucide="network"></i>
+                    </div>
+                    <h3>Infrastructure</h3>
+                    <p>Designing resilient network architectures with firewalls, VPNs, and multi-tier topologies.</p>
+                    <div class="card-tags">
+                        <span>Firewall Config</span>
+                        <span>VPN & Transit Gateway</span>
+                        <span>Wireshark</span>
+                        <span>Packet Analysis</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
+
+                <!-- Offensive Security -->
+                <div class="capability-card reveal clickable-card" data-glow="pink" data-modal="cap-offensive">
+                    <div class="card-icon">
+                        <i data-lucide="crosshair"></i>
+                    </div>
+                    <h3>Offensive Security</h3>
+                    <p>Thinking like an attacker to stay ahead: vulnerability discovery, penetration testing, and red
+                        team ops.</p>
+                    <div class="card-tags">
+                        <span>Burp Suite</span>
+                        <span>Metasploit</span>
+                        <span>Nmap</span>
+                        <span>OWASP ZAP</span>
+                        <span>CTF & Bug Bounty</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
+
+                <!-- Automation -->
+                <div class="capability-card reveal clickable-card" data-glow="violet" data-modal="cap-automation">
+                    <div class="card-icon">
+                        <i data-lucide="terminal"></i>
+                    </div>
+                    <h3>Automation & Tooling</h3>
+                    <p>Eliminating manual overhead by scripting security workflows and infrastructure provisioning.</p>
+                    <div class="card-tags">
+                        <span>Python</span>
+                        <span>Bash</span>
+                        <span>Terraform</span>
+                        <span>Log Parsing</span>
+                        <span>Infrastructure as Code</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Selected Work</span>
+            </div>
+            <h2 class="section-heading reveal">Projects That Tell a Story</h2>
+
+            <div class="projects-showcase">
+                <!-- Project 1 — Featured -->
+                <div class="project-story featured reveal clickable-card" data-modal="proj-chaos">
+                    <div class="project-meta">
+                        <span class="project-tag featured-tag">Featured</span>
+                        <div class="project-links">
+                            <a href="https://github.com/Maddy6565/AWS-Network-Chaos-Monkey" target="_blank"
+                                aria-label="View on GitHub">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="#" aria-label="View live project">
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>AWS Network Chaos Monkey</h3>
+                    <div class="project-narrative">
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Challenge</span>
+                            <p>Cloud networks often appear resilient until they're tested under real-world failure
+                                conditions. Most teams discover weak points in routing and redundancy only after an
+                                outage hits production.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Approach</span>
+                            <p>Built a chaos engineering tool that programmatically simulates random network failures
+                                across AWS VPCs, disrupting route tables, security groups, and subnet associations to
+                                expose hidden vulnerabilities before they become incidents.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Outcome</span>
+                            <p>Identified critical single points of failure in multi-AZ architectures, enabling
+                                proactive hardening that prevents cascading network failures.</p>
+                        </div>
+                    </div>
+                    <div class="project-stack">
+                        <span>Python</span>
+                        <span>AWS Boto3</span>
+                        <span>Lambda</span>
+                        <span>VPC</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-story reveal clickable-card" data-modal="proj-monitoring">
+                    <div class="project-meta">
+                    </div>
+                    <h3>Unified Cloud Monitoring Stack</h3>
+                    <div class="project-narrative">
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Challenge</span>
+                            <p>Security visibility was fragmented. CloudWatch logs, GuardDuty alerts, and VPC Flow Logs
+                                existed in silos, making real-time threat correlation nearly impossible.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Approach</span>
+                            <p>Designed and deployed a centralized SIEM integration that ingests, normalizes, and
+                                correlates multi-source telemetry into unified dashboards with automated alerting rules.
+                            </p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Outcome</span>
+                            <p>Achieved full-spectrum threat visibility with sub-minute alert latency, transforming
+                                reactive monitoring into continuous, proactive threat detection.</p>
+                        </div>
+                    </div>
+                    <div class="project-stack">
+                        <span>CloudWatch</span>
+                        <span>GuardDuty</span>
+                        <span>SIEM</span>
+                        <span>JSON</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-story reveal clickable-card" data-modal="proj-network">
+                    <div class="project-meta">
+                    </div>
+                    <h3>Multi-Tier AWS Network Architecture</h3>
+                    <div class="project-narrative">
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Challenge</span>
+                            <p>Needed a production-grade VPC topology that enforces strict network segmentation while
+                                maintaining seamless service communication across public and private layers.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Approach</span>
+                            <p>Engineered a multi-tier VPC architecture with public/private subnets, ALB, NAT Gateway,
+                                VPC peering, and complex routing rules, all provisioned through Terraform for
+                                repeatable deployments.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Outcome</span>
+                            <p>Created a battle-tested networking blueprint that enforces zero-trust segmentation and
+                                serves as a reusable template for production cloud environments.</p>
+                        </div>
+                    </div>
+                    <div class="project-stack">
+                        <span>VPC</span>
+                        <span>Terraform</span>
+                        <span>ALB</span>
+                        <span>NAT Gateway</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-story reveal clickable-card" data-modal="proj-redteam">
+                    <div class="project-meta">
+                    </div>
+                    <h3>Home Lab Red Team Simulation</h3>
+                    <div class="project-narrative">
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Challenge</span>
+                            <p>Understanding real-world attack chains requires more than theory. It demands hands-on
+                                execution in controlled environments that mirror enterprise infrastructure.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Approach</span>
+                            <p>Executed a full multi-stage attack chain, from initial reconnaissance through privilege
+                                escalation to domain admin, using Nmap, Burp Suite, SQLMap, and Metasploit, then mapped
+                                every finding to the PTES framework.</p>
+                        </div>
+                        <div class="narrative-block">
+                            <span class="narrative-label">The Outcome</span>
+                            <p>Documented a comprehensive attack narrative that sharpens both offensive skills and
+                                defensive awareness, bridging the gap between red and blue team perspectives.</p>
+                        </div>
+                    </div>
+                    <div class="project-stack">
+                        <span>Kali Linux</span>
+                        <span>Metasploit</span>
+                        <span>Active Directory</span>
+                        <span>Burp Suite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="section">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Journey</span>
+            </div>
+            <h2 class="section-heading reveal">Growth Through Practice</h2>
+
+            <div class="journey-timeline">
+                <!-- Nano Technologies -->
+                <div class="journey-card reveal clickable-card" data-modal="job-nano">
+                    <div class="journey-period">
+                        <span class="journey-date">Dec 2024 to Present</span>
+                        <div class="journey-dot active"></div>
+                    </div>
+                    <div class="journey-body">
+                        <h3>Cloud Security Analyst</h3>
+                        <h4>Nano Technologies Limited</h4>
+                        <p>
+                            Diagnosing and resolving complex VPC routing failures across multi-account AWS environments.
+                            Automated CloudWatch log parsing pipelines that cut manual investigation overhead by 40%.
+                            Strengthened IAM security postures to enforce least-privilege access and prevent
+                            unauthorized lateral movement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- X-Biz -->
+                <div class="journey-card reveal clickable-card" data-modal="job-xbiz">
+                    <div class="journey-period">
+                        <span class="journey-date">Jan 2021 to Jan 2022</span>
+                        <div class="journey-dot"></div>
+                    </div>
+                    <div class="journey-body">
+                        <h3>Cybersecurity Analyst</h3>
+                        <h4>X-Biz TechVentures</h4>
+                        <p>
+                            Led reconnaissance and enumeration campaigns on client-facing applications. Uncovered API
+                            vulnerabilities, conducted SSL/TLS configuration reviews, and built custom Burp Suite
+                            extensions to automate repetitive security assessments.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Cymune -->
+                <div class="journey-card reveal clickable-card" data-modal="job-cymune">
+                    <div class="journey-period">
+                        <span class="journey-date">Jan 2020 to Dec 2020</span>
+                        <div class="journey-dot"></div>
+                    </div>
+                    <div class="journey-body">
+                        <h3>Security Analyst Intern</h3>
+                        <h4>Cymune</h4>
+                        <p>
+                            First professional exposure to live SOC operations: triaging brute-force alerts, conducting
+                            privilege audits, and contributing to internal detection rule development. This is where the
+                            curiosity became a calling.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="journey-card education reveal clickable-card" data-modal="edu-durham">
+                    <div class="journey-period">
+                        <span class="journey-date">Education</span>
+                        <div class="journey-dot edu"></div>
+                    </div>
+                    <div class="journey-body">
+                        <h3>Cybersecurity</h3>
+                        <h4>Durham College</h4>
+                        <p>
+                            Focused on advanced offensive and defensive security practices, threat intelligence, and
+                            real-world cyber incident handling.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="journey-card education reveal clickable-card" data-modal="edu-fanshawe">
+                    <div class="journey-period">
+                        <span class="journey-date"></span>
+                        <div class="journey-dot edu"></div>
+                    </div>
+                    <div class="journey-body">
+                        <h3>Information Security Management</h3>
+                        <h4>Fanshawe College</h4>
+                        <p>
+                            Studied enterprise security governance, risk management frameworks, and compliance-driven
+                            security strategies.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="journey-card education reveal clickable-card" data-modal="edu-lpu">
+                    <div class="journey-period">
+                        <span class="journey-date"></span>
+                        <div class="journey-dot edu"></div>
+                    </div>
+                    <div class="journey-body">
+                        <h3>B.Tech, Computer Science Engineering</h3>
+                        <h4>Lovely Professional University</h4>
+                        <p>
+                            Built a strong foundation in computer science fundamentals, software development, and
+                            systems architecture.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- Writing / Blog Section -->
+    <section id="writing" class="section">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Writing</span>
+            </div>
+            <h2 class="section-heading reveal">Thoughts on Security</h2>
+
+            <div class="writing-grid">
+                <a href="https://medium.com/@manideep.puligilla1998" target="_blank"
+                    class="article-card reveal clickable-card">
+                    <div class="article-content">
+                        <span class="article-date">Latest on Medium</span>
+                        <h3>Explore My Technical Writings</h3>
+                        <p>Deep dives into Cloud Security, SOC operations, and the evolving threat landscape. Read my
+                            latest thoughts and tutorials on Medium.</p>
+                        <span class="read-more">Read Articles <i data-lucide="arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="connect" class="section cta-section">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2 class="cta-heading">
+                    Let's Build Something<br>
+                    <span class="text-accent">Worth Defending.</span>
+                </h2>
+                <p class="cta-text">
+                    I'm actively looking for opportunities in Cloud Security and SOC operations where I can make real
+                    impact. Whether you have a challenge to solve, a team to grow, or just want to exchange ideas, I'd
+                    love to hear from you.
+                </p>
+                <div class="cta-actions">
+                    <div class="email-copy-container" id="email-copy-btn">
+                        <button class="btn btn-primary btn-large">
+                            <span>Start a Conversation</span>
+                            <i data-lucide="mail"></i>
+                        </button>
+                        <span class="email-tooltip">Copy: manideep.recovery@gmail.com</span>
+                        <span class="copy-success-msg">Copied!</span>
+                    </div>
+                    <a href="https://www.linkedin.com/in/manideep06" target="_blank" class="btn btn-ghost btn-large">
+                        <span>Connect on LinkedIn</span>
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detail Modal -->
+    <div class="detail-modal" id="detail-modal">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close" aria-label="Close details">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modal-body">
+                <!-- Dynamic content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="https://github.com/Maddy6565" target="_blank" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/manideep06" target="_blank" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="mailto:manideep.recovery@gmail.com" aria-label="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+                <p class="footer-credit">Designed &amp; Built by Manideep.P</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
